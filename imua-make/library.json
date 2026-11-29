@@ -1,9 +1,9 @@
 {
  "product": "Make",
  "client": "Imua Onipaa",
- "captured": "2026-11-26 to 2026-11-27",
+ "captured": "2026-11-26 to 2026-11-28",
  "image_size": "1568 wide (1568x755 for Nov 26 captures; 1568x711 for most Nov 27 captures)",
- "count": 52,
+ "count": 53,
  "images": [
   {
    "folder": "scenarios",
@@ -185,23 +185,23 @@
    "folder": "troubleshooting",
    "filename": "make_troubleshooting_missing-connection-module.png",
    "url": "https://raw.githubusercontent.com/aagejaadmin/aageja-screenshots/main/imua-make/troubleshooting/make_troubleshooting_missing-connection-module.png",
-   "description": "Missing connection: the Google Sheets module settings showing only the required Connection field with a Create a connection button, and Cancel and Save.",
+   "description": "Missing connection: in a learner's copy of the Lesson 5 public scenario, the Google Sheets module settings show only the required Connection field set to Choose an account, an Add button, and Cancel and Save.",
    "alt": "Make Google Sheets module with no connection set",
    "module": "Troubleshooting",
    "screen": "Missing connection module",
-   "source_url": "https://us2.make.com/3530506/scenarios/7205977/edit",
-   "captured": "2026-11-26"
+   "source_url": "https://us2.make.com/3530506/scenarios/7222282/edit",
+   "captured": "2026-11-28"
   },
   {
    "folder": "troubleshooting",
    "filename": "make_troubleshooting_run-blocked-warning.png",
    "url": "https://raw.githubusercontent.com/aagejaadmin/aageja-screenshots/main/imua-make/troubleshooting/make_troubleshooting_run-blocked-warning.png",
-   "description": "Run blocked: clicking Run once opens Messages with Google Sheets, Connection: Value must not be empty, an Ignore warnings box and only a Cancel button.",
+   "description": "Run blocked: in a learner's copy of the Lesson 5 public scenario, clicking Run once opens Messages headed Google Sheets with the warning \"This module doesn't have a connection. Create a connection in the module settings to continue.\" shown twice, an Ignore warnings box and a Cancel button.",
    "alt": "Make Messages warning blocking Run once",
    "module": "Troubleshooting",
    "screen": "Run blocked warning",
-   "source_url": "https://us2.make.com/3530506/scenarios/7205977/edit",
-   "captured": "2026-11-26"
+   "source_url": "https://us2.make.com/3530506/scenarios/7222282/edit",
+   "captured": "2026-11-28"
   },
   {
    "folder": "troubleshooting",
@@ -598,6 +598,17 @@
    "source_url": "https://us2.make.com/3530506/scenarios/7217918/edit",
    "captured": "2026-11-27",
    "image_size": "1568x756"
+  },
+  {
+   "folder": "troubleshooting",
+   "filename": "make_troubleshooting_public-scenario-page.png",
+   "url": "https://raw.githubusercontent.com/aagejaadmin/aageja-screenshots/main/imua-make/troubleshooting/make_troubleshooting_public-scenario-page.png",
+   "description": "Public scenario page for Lesson 5 — Hotel Complaint Log (broken): the title, a Use this scenario button, the three steps (Tools Basic trigger, Make AI Toolkit Categorize text, Google Sheets Add a Row) and Created by (name covered).",
+   "alt": "Make public scenario page with Use this scenario button",
+   "module": "Troubleshooting",
+   "screen": "Public scenario page",
+   "source_url": "https://us2.make.com/public/shared-scenario/60SwptUF0EU/lesson-5-hotel-complaint-log-broken",
+   "captured": "2026-11-28"
   }
  ],
  "not_captured": [],
