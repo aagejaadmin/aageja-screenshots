@@ -3,7 +3,7 @@
   "client": "Sigma Computing",
   "captured": "2026-12-01",
   "image_size": "original",
-  "count": 35,
+  "count": 37,
   "images": [
     {
       "folder": "test-agents-with-evaluation-suites",
@@ -295,7 +295,7 @@
       "folder": "retrieve-runs-and-score-them",
       "filename": "sigma-agents_retrieve-runs-and-score-them_readable-answers-are-on-span-rows.png",
       "url": "retrieve-runs-and-score-them/sigma-agents_retrieve-runs-and-score-them_readable-answers-are-on-span-rows.png",
-      "description": "Retrieve runs and score them, Readable answers are on span rows: a worksheet table named AI_USAGE_AAGEJA with Output text, upstreamCaller, Span Id and Span Type columns, rows marked generation, span, tool or chat-element, and a Properties and Columns side panel.",
+      "description": "Retrieve runs and score them, Readable answers are on span rows: a worksheet table named AI_USAGE_AAGEJA with Output text, upstreamCaller, Span Id and Span Type columns, Span Type values generation, span and tool, upstreamCaller values including chat-element, and a Properties and Columns side panel.",
       "alt": "Sigma-Agents Retrieve runs and score them screen showing span rows with readable answers",
       "elements": [],
       "module": "Retrieve runs and score them",
@@ -341,6 +341,32 @@
       "screen": "Look up Expected output and Prompt from Eval cases",
       "page_title": "Retrieve runs and score them",
       "source_path": "Retrieve runs and score them, page 9",
+      "captured": "2026-12-01"
+    },
+    {
+      "folder": "retrieve-runs-and-score-them",
+      "filename": "sigma-agents_retrieve-runs-and-score-them_prompt-key-column-and-expected-output.png",
+      "url": "retrieve-runs-and-score-them/sigma-agents_retrieve-runs-and-score-them_prompt-key-column-and-expected-output.png",
+      "description": "Retrieve runs and score them, Prompt key column and Expected output: the formula bar shows Trim(Replace(Text([Input]), …)), and the Prompt key column lists prompts such as \"Record an important insight about total revenue.\" on span rows, with Eval case and Expected output from Eval cases filled in beside them.",
+      "alt": "Sigma-Agents AI column review cases table with the Prompt key column and Expected output filled in on span rows",
+      "elements": [],
+      "module": "Retrieve runs and score them",
+      "screen": "Prompt key column and Expected output",
+      "page_title": "Retrieve runs and score them",
+      "source_path": "Retrieve runs and score them, lab fix (Prompt key lookup)",
+      "captured": "2026-12-01"
+    },
+    {
+      "folder": "retrieve-runs-and-score-them",
+      "filename": "sigma-agents_retrieve-runs-and-score-them_look-up-expected-output-on-prompt-key.png",
+      "url": "retrieve-runs-and-score-them/sigma-agents_retrieve-runs-and-score-them_look-up-expected-output-on-prompt-key.png",
+      "description": "Retrieve runs and score them, Look up Expected output on Prompt key: the Add lookup dialog with Evals - Eval cases as the source, Eval case and Expected output as columns to add, Prompt key mapped to Prompt, and Keys with matches reading 16.6%, with Cancel and Done buttons.",
+      "alt": "Sigma-Agents Add lookup dialog matching Prompt key to Prompt in Eval cases",
+      "elements": [],
+      "module": "Retrieve runs and score them",
+      "screen": "Look up Expected output on Prompt key",
+      "page_title": "Retrieve runs and score them",
+      "source_path": "Retrieve runs and score them, lab fix (Prompt key lookup)",
       "captured": "2026-12-01"
     },
     {
