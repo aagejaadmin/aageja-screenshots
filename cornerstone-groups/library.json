@@ -1,0 +1,62 @@
+{
+  "product": "Cornerstone Learn",
+  "client": "Cornerstone",
+  "captured": "2026-12-01",
+  "image_size": "original",
+  "count": 4,
+  "images": [
+    {
+      "folder": "group-create-edit",
+      "filename": "cornerstone-learn_group-create-edit_group-create-edit.png",
+      "url": "group-create-edit/cornerstone-learn_group-create-edit_group-create-edit.png",
+      "description": "Group - Create/Edit: the Create Group form with Define Group fields (Name, ID, Description), Details (Parent, Owner, Active, Freeze Group Processing), Upload Users with Browse and Add, Group Criteria, Cancel and Save buttons, and Modification History.",
+      "alt": "Cornerstone Learn Group - Create/Edit screen showing the Create Group form",
+      "elements": [],
+      "module": "Group - Create/Edit",
+      "screen": "Group - Create/Edit",
+      "page_title": "Group - Create/Edit",
+      "source_path": "Group - Create/Edit, page 2",
+      "captured": "2026-12-01"
+    },
+    {
+      "folder": "group-create-edit",
+      "filename": "cornerstone-learn_group-create-edit_group-preview.png",
+      "url": "group-create-edit/cornerstone-learn_group-create-edit_group-preview.png",
+      "description": "Group - Create/Edit, Group Preview: the Group Preview section with instructional text about generating a membership preview and saving drafts, and two buttons at the bottom right: Save Draft and Generate Preview.",
+      "alt": "Cornerstone Learn Group Create/Edit screen showing the Group Preview section",
+      "elements": [],
+      "module": "Group - Create/Edit",
+      "screen": "Group Preview",
+      "page_title": "Group - Create/Edit",
+      "source_path": "Group - Create/Edit, page 3",
+      "captured": "2026-12-01"
+    },
+    {
+      "folder": "group-create-edit",
+      "filename": "cornerstone-learn_group-create-edit_concurrent-group-edits-guardrail.png",
+      "url": "group-create-edit/cornerstone-learn_group-create-edit_concurrent-group-edits-guardrail.png",
+      "description": "Group - Create/Edit, Concurrent Group Edits Guardrail: a Group Modified dialog with a yellow warning triangle, explanatory text saying the group was changed so edits will not be saved, and Go Back and Close buttons.",
+      "alt": "Cornerstone Learn Group Modified concurrent edits warning dialog",
+      "elements": [],
+      "module": "Group - Create/Edit",
+      "screen": "Concurrent Group Edits Guardrail",
+      "page_title": "Group - Create/Edit",
+      "source_path": "Group - Create/Edit, page 5",
+      "captured": "2026-12-01"
+    },
+    {
+      "folder": "group-create-edit",
+      "filename": "cornerstone-learn_group-create-edit_duplicate-group-name-notification.png",
+      "url": "group-create-edit/cornerstone-learn_group-create-edit_duplicate-group-name-notification.png",
+      "description": "Group - Create/Edit, Duplicate Group Name Notification: a dialog with a warning icon and the heading 'Duplicate group name detected', a list of languages where the name already exists, a permissions note, and Go back and Save buttons.",
+      "alt": "Cornerstone Learn Group Create/Edit duplicate group name notification dialog",
+      "elements": [],
+      "module": "Group - Create/Edit",
+      "screen": "Duplicate Group Name Notification",
+      "page_title": "Group - Create/Edit",
+      "source_path": "Group - Create/Edit, page 5",
+      "captured": "2026-12-01"
+    }
+  ],
+  "not_captured": []
+}
