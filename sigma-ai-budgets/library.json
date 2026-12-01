@@ -1,0 +1,130 @@
+{
+  "product": "Sigma-AI-Budgets",
+  "client": "Sigma Computing",
+  "captured": "2026-12-01",
+  "image_size": "original",
+  "count": 8,
+  "images": [
+    {
+      "folder": "set-monthly-ai-budgets",
+      "filename": "sigma-ai-budgets_set-monthly-ai-budgets_budgets-tab.png",
+      "url": "set-monthly-ai-budgets/sigma-ai-budgets_set-monthly-ai-budgets_budgets-tab.png",
+      "description": "Set monthly AI budgets, Budgets tab: Administration > AI settings with the Budgets (Beta) tab open, showing AI provider model costs (Input, Cache read, Cache write and Output prices per 1M tokens, each model marked List price) with an Edit button, Default AI budget (Unlimited) with an Edit button, and AI budget overrides with Add budget override and a greyed-out Reorder teams button.",
+      "alt": "Sigma AI settings Budgets tab with AI provider model costs, Default AI budget and AI budget overrides",
+      "elements": [],
+      "module": "Set monthly AI budgets",
+      "screen": "Budgets tab",
+      "page_title": "Set monthly AI budgets",
+      "source_path": "Set monthly AI budgets, page 1",
+      "captured": "2026-12-01"
+    },
+    {
+      "folder": "set-monthly-ai-budgets",
+      "filename": "sigma-ai-budgets_set-monthly-ai-budgets_edit-ai-provider-model-costs.png",
+      "url": "set-monthly-ai-budgets/sigma-ai-budgets_set-monthly-ai-budgets_edit-ai-provider-model-costs.png",
+      "description": "Set monthly AI budgets, Edit AI provider model costs: the AI provider model costs table in edit mode, with a price box per model for Input, Cache read, Cache write and Output, and Reset to list prices, Cancel and Save buttons above the table.",
+      "alt": "AI provider model costs in edit mode with price boxes and Reset to list prices, Cancel and Save buttons",
+      "elements": [],
+      "module": "Set monthly AI budgets",
+      "screen": "Edit AI provider model costs",
+      "page_title": "Set monthly AI budgets",
+      "source_path": "Set monthly AI budgets, page 2",
+      "captured": "2026-12-01"
+    },
+    {
+      "folder": "set-monthly-ai-budgets",
+      "filename": "sigma-ai-budgets_set-monthly-ai-budgets_default-ai-budget-panel.png",
+      "url": "set-monthly-ai-budgets/sigma-ai-budgets_set-monthly-ai-budgets_default-ai-budget-panel.png",
+      "description": "Set monthly AI budgets, Default AI budget panel: a side panel titled Default AI budget, applying to all users without AI budget overrides, with an empty Monthly budget per user box ($ ... / month), the hint \"Leave empty for an unlimited budget\", and Cancel and Save buttons.",
+      "alt": "Default AI budget panel with the Monthly budget per user box and Cancel and Save buttons",
+      "elements": [],
+      "module": "Set monthly AI budgets",
+      "screen": "Default AI budget panel",
+      "page_title": "Set monthly AI budgets",
+      "source_path": "Set monthly AI budgets, page 3",
+      "captured": "2026-12-01"
+    },
+    {
+      "folder": "set-monthly-ai-budgets",
+      "filename": "sigma-ai-budgets_set-monthly-ai-budgets_add-budget-override-users.png",
+      "url": "set-monthly-ai-budgets/sigma-ai-budgets_set-monthly-ai-budgets_add-budget-override-users.png",
+      "description": "Set monthly AI budgets, Add budget override for a user: a side panel titled Add budget override, with Override type set to Users (Teams and Account types beside it), a Search for a user box, a Monthly budget per user box with the note \"Replaces the default AI budget.\", and Cancel and Add buttons.",
+      "alt": "Add budget override panel with Override type Users, user search and Monthly budget per user",
+      "elements": [],
+      "module": "Set monthly AI budgets",
+      "screen": "Add budget override for a user",
+      "page_title": "Set monthly AI budgets",
+      "source_path": "Set monthly AI budgets, page 4",
+      "captured": "2026-12-01"
+    },
+    {
+      "folder": "set-monthly-ai-budgets",
+      "filename": "sigma-ai-budgets_set-monthly-ai-budgets_add-budget-override-account-type.png",
+      "url": "set-monthly-ai-budgets/sigma-ai-budgets_set-monthly-ai-budgets_add-budget-override-account-type.png",
+      "description": "Set monthly AI budgets, Add budget override for an account type: the Add budget override panel with Override type set to Account types, a Select an account type list, a Monthly budget per user box with the note \"Replaces the default AI budget.\", and Cancel and Add buttons.",
+      "alt": "Add budget override panel with Override type Account types and an account type list",
+      "elements": [],
+      "module": "Set monthly AI budgets",
+      "screen": "Add budget override for an account type",
+      "page_title": "Set monthly AI budgets",
+      "source_path": "Set monthly AI budgets, page 5",
+      "captured": "2026-12-01"
+    },
+    {
+      "folder": "set-monthly-ai-budgets",
+      "filename": "sigma-ai-budgets_set-monthly-ai-budgets_overrides-and-ai-spending-by-user.png",
+      "url": "set-monthly-ai-budgets/sigma-ai-budgets_set-monthly-ai-budgets_overrides-and-ai-spending-by-user.png",
+      "description": "Set monthly AI budgets, AI budget overrides and AI spending by user: the lower part of the Budgets tab, with AI budget overrides (Add budget override, greyed-out Reorder teams, no overrides yet), AI spending by user (rank, user, Spent $0.30, Budget used Unlimited) with a View all AI budget usage link, and AI column token limits for the Snowflake connection.",
+      "alt": "Budgets tab showing AI budget overrides, AI spending by user and AI column token limits",
+      "elements": [],
+      "module": "Set monthly AI budgets",
+      "screen": "AI budget overrides and AI spending by user",
+      "page_title": "Set monthly AI budgets",
+      "source_path": "Set monthly AI budgets, page 6",
+      "captured": "2026-12-01"
+    },
+    {
+      "folder": "set-monthly-ai-budgets",
+      "filename": "sigma-ai-budgets_set-monthly-ai-budgets_ai-usage-dashboard.png",
+      "url": "set-monthly-ai-budgets/sigma-ai-budgets_set-monthly-ai-budgets_ai-usage-dashboard.png",
+      "description": "Set monthly AI budgets, AI usage dashboard: Administration > Usage > AI with the AI usage page, showing Product filters (All, Agent, Search indexing), totals for tokens, active users, requests and average response time, a Token consumption over time chart, and an AI usage analyst panel.",
+      "alt": "AI usage dashboard with token, user and request totals and a token consumption chart",
+      "elements": [],
+      "module": "Set monthly AI budgets",
+      "screen": "AI usage dashboard",
+      "page_title": "Set monthly AI budgets",
+      "source_path": "Set monthly AI budgets, page 7",
+      "captured": "2026-12-01"
+    },
+    {
+      "folder": "set-monthly-ai-budgets",
+      "filename": "sigma-ai-budgets_set-monthly-ai-budgets_ai-usage-in-your-profile.png",
+      "url": "set-monthly-ai-budgets/sigma-ai-budgets_set-monthly-ai-budgets_ai-usage-in-your-profile.png",
+      "description": "Set monthly AI budgets, AI usage in your profile: the Your profile page with an AI usage (Beta) card showing Spent this month $0.30, Monthly budget Unlimited and \"Resets January 1, 2027 (UTC)\".",
+      "alt": "Your profile page AI usage card with spend this month, monthly budget and reset date",
+      "elements": [],
+      "module": "Set monthly AI budgets",
+      "screen": "AI usage in your profile",
+      "page_title": "Set monthly AI budgets",
+      "source_path": "Set monthly AI budgets, page 8",
+      "captured": "2026-12-01"
+    }
+  ],
+  "not_captured": [
+    {
+      "target": "Reorder teams panel",
+      "reason": "The Reorder teams button stays greyed out until team overrides exist; no overrides were saved in the trial.",
+      "captured": "2026-12-01"
+    },
+    {
+      "target": "More menu on an override row (Edit budget, Delete budget)",
+      "reason": "Needs a saved override; none were saved in the trial.",
+      "captured": "2026-12-01"
+    },
+    {
+      "target": "80% warning and budget-reached message in chat",
+      "reason": "Needs a user at or near a budget limit.",
+      "captured": "2026-12-01"
+    }
+  ]
+}
