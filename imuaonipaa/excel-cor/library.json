@@ -1,0 +1,143 @@
+{
+ "product": "Microsoft Excel (Microsoft 365)",
+ "client": "University of Hawaii",
+ "captured": "2026-12-06",
+ "image_size": "1456x786 for full-window captures; 415x378 Format Cells dialog; 1182x195 Save As strip",
+ "count": 11,
+ "not_captured": [],
+ "capture_method": "Captured in desktop Excel for Microsoft 365 on Windows from a working copy of Client Intake Log - Starter.xlsx, following the outline steps in order. The ribbon shows the capturing computer's add-ins (Acrobat tab, Claude, Copilot); classroom computers may differ. Account initials covered.",
+ "images": [
+  {
+   "folder": "lesson-1",
+   "filename": "excel_lesson-1_01-starter-as-opened.png",
+   "url": "https://raw.githubusercontent.com/aagejaadmin/aageja-screenshots/main/imuaonipaa/excel-cor/lesson-1/excel_lesson-1_01-starter-as-opened.png",
+   "description": "Lesson 1, Set Up the Client Intake Log — step 1, the starter workbook as opened: row 1 headings nm, doc, rcvd, amt, stat; columns A to E too narrow, so client names and document types are cut off and many Date Received (C) and Amount (D) cells show #####; the text dates Jan 10 (row 8), Jan 24 (row 21) and Feb 05 (row 33) show as text; amounts in mixed formats (13215, 15,176, 911.07); sheet tab Sheet1.",
+   "alt": "Excel starter workbook with short headings, narrow columns and ##### cells",
+   "module": "Lesson 1",
+   "screen": "Starter as opened",
+   "source_url": "",
+   "captured": "2026-12-06",
+   "image_size": "1456x786"
+  },
+  {
+   "folder": "lesson-1",
+   "filename": "excel_lesson-1_02-format-cells-date-3-14-2012.png",
+   "url": "https://raw.githubusercontent.com/aagejaadmin/aageja-screenshots/main/imuaonipaa/excel-cor/lesson-1/excel_lesson-1_02-format-cells-date-3-14-2012.png",
+   "description": "Lesson 1, Set Up the Client Intake Log — step 3, the Format Cells dialog (Ctrl+1) on the Number tab with the Date Received cells selected: Category Date, Type *3/14/2012 selected (first in the list), Sample 1/6/2026, Locale English (United States); OK and Cancel.",
+   "alt": "Format Cells dialog with Date category and the 3/14/2012 type selected",
+   "module": "Lesson 1",
+   "screen": "Format Cells, Date",
+   "source_url": "",
+   "captured": "2026-12-06",
+   "image_size": "415x378"
+  },
+  {
+   "folder": "lesson-1",
+   "filename": "excel_lesson-1_03-text-dates-after-date-format.png",
+   "url": "https://raw.githubusercontent.com/aagejaadmin/aageja-screenshots/main/imuaonipaa/excel-cor/lesson-1/excel_lesson-1_03-text-dates-after-date-format.png",
+   "description": "Lesson 1, Set Up the Client Intake Log — after steps 2 and 3: row 1 headings typed (Client, Document Type, Date Received, Amount, Status; columns still narrow, so Document Type, Date Received and Amount are cut off); every real date in column C shows ##### while the three text dates still show as text, left-aligned: Jan 10 (C8), Jan 24 (C21), Feb 05 (C33).",
+   "alt": "Date Received column after the date format, three text dates still showing as text",
+   "module": "Lesson 1",
+   "screen": "Text dates to retype",
+   "source_url": "",
+   "captured": "2026-12-06",
+   "image_size": "1456x786"
+  },
+  {
+   "folder": "lesson-1",
+   "filename": "excel_lesson-1_04-accounting-number-format-button.png",
+   "url": "https://raw.githubusercontent.com/aagejaadmin/aageja-screenshots/main/imuaonipaa/excel-cor/lesson-1/excel_lesson-1_04-accounting-number-format-button.png",
+   "description": "Lesson 1, Set Up the Client Intake Log — step 5, Amount cells D2:D41 selected and the pointer on the Home tab Number group Accounting Number Format ($) button, tooltip \"Accounting Number Format — Format as Dollars, Euros, or other currency.\"; column C now all #####.",
+   "alt": "Home tab Accounting Number Format button with its tooltip",
+   "module": "Lesson 1",
+   "screen": "Accounting Number Format",
+   "source_url": "",
+   "captured": "2026-12-06",
+   "image_size": "1456x786"
+  },
+  {
+   "folder": "lesson-1",
+   "filename": "excel_lesson-1_05-format-menu-autofit-column-width.png",
+   "url": "https://raw.githubusercontent.com/aagejaadmin/aageja-screenshots/main/imuaonipaa/excel-cor/lesson-1/excel_lesson-1_05-format-menu-autofit-column-width.png",
+   "description": "Lesson 1, Set Up the Client Intake Log — step 6, columns A to E selected and Home > Cells > Format open: Cell Size (Row Height, AutoFit Row Height, Column Width, AutoFit Column Width, Default Width), Visibility, Organize Sheets (Rename Sheet, Move or Copy Sheet, Tab Color), Protection, Format Cells; columns C and D show ##### in every row.",
+   "alt": "Home Format menu open with AutoFit Column Width",
+   "module": "Lesson 1",
+   "screen": "Format menu, AutoFit",
+   "source_url": "",
+   "captured": "2026-12-06",
+   "image_size": "1456x786"
+  },
+  {
+   "folder": "lesson-1",
+   "filename": "excel_lesson-1_06-after-autofit-no-hashes.png",
+   "url": "https://raw.githubusercontent.com/aagejaadmin/aageja-screenshots/main/imuaonipaa/excel-cor/lesson-1/excel_lesson-1_06-after-autofit-no-hashes.png",
+   "description": "Lesson 1, Set Up the Client Intake Log — after step 6: every column fits its contents, no #####; Date Received shows every date as m/d/yyyy, right-aligned (rows 8, 21 and 33 now 1/10/2026, 1/24/2026, 2/5/2026); Amount in Accounting format with $ and two decimals; sheet tab still Sheet1.",
+   "alt": "Client intake sheet after AutoFit with dates and amounts formatted",
+   "module": "Lesson 1",
+   "screen": "After AutoFit",
+   "source_url": "",
+   "captured": "2026-12-06",
+   "image_size": "1456x786"
+  },
+  {
+   "folder": "lesson-1",
+   "filename": "excel_lesson-1_07-freeze-panes-menu.png",
+   "url": "https://raw.githubusercontent.com/aagejaadmin/aageja-screenshots/main/imuaonipaa/excel-cor/lesson-1/excel_lesson-1_07-freeze-panes-menu.png",
+   "description": "Lesson 1, Set Up the Client Intake Log — step 7, cell A2 selected and View > Freeze Panes open: Freeze Panes (keep rows and columns visible based on the current selection), Freeze Top Row, Freeze First Column.",
+   "alt": "View tab Freeze Panes menu open with cell A2 selected",
+   "module": "Lesson 1",
+   "screen": "Freeze Panes menu",
+   "source_url": "",
+   "captured": "2026-12-06",
+   "image_size": "1456x786"
+  },
+  {
+   "folder": "lesson-1",
+   "filename": "excel_lesson-1_08-heading-row-frozen-at-row-41.png",
+   "url": "https://raw.githubusercontent.com/aagejaadmin/aageja-screenshots/main/imuaonipaa/excel-cor/lesson-1/excel_lesson-1_08-heading-row-frozen-at-row-41.png",
+   "description": "Lesson 1, Set Up the Client Intake Log — after step 7: scrolled down to the last data row (41, Lee, E.) with row 1 (Client, Document Type, Date Received, Amount, Status) still at the top; rows 20 to 41 visible.",
+   "alt": "Heading row stays visible while scrolled to row 41",
+   "module": "Lesson 1",
+   "screen": "Heading row frozen",
+   "source_url": "",
+   "captured": "2026-12-06",
+   "image_size": "1456x786"
+  },
+  {
+   "folder": "lesson-1",
+   "filename": "excel_lesson-1_09-sheet-tab-rename-mode.png",
+   "url": "https://raw.githubusercontent.com/aagejaadmin/aageja-screenshots/main/imuaonipaa/excel-cor/lesson-1/excel_lesson-1_09-sheet-tab-rename-mode.png",
+   "description": "Lesson 1, Set Up the Client Intake Log — step 8, the Sheet1 tab double-clicked and in rename mode (name highlighted), sheet at the top with the formatted data.",
+   "alt": "Sheet1 tab in rename mode",
+   "module": "Lesson 1",
+   "screen": "Rename sheet tab",
+   "source_url": "",
+   "captured": "2026-12-06",
+   "image_size": "1456x786"
+  },
+  {
+   "folder": "lesson-1",
+   "filename": "excel_lesson-1_10-save-as-file-name.png",
+   "url": "https://raw.githubusercontent.com/aagejaadmin/aageja-screenshots/main/imuaonipaa/excel-cor/lesson-1/excel_lesson-1_10-save-as-file-name.png",
+   "description": "Lesson 1, Set Up the Client Intake Log — step 9, the Save As dialog with File name \"Client Intake Log - Leilani\" (example learner name) and Save as type Excel Workbook (*.xlsx); Save and Cancel. Folder pane and file details not shown.",
+   "alt": "Save As dialog with the file name Client Intake Log - Leilani",
+   "module": "Lesson 1",
+   "screen": "Save As, file name",
+   "source_url": "",
+   "captured": "2026-12-06",
+   "image_size": "1182x195"
+  },
+  {
+   "folder": "lesson-1",
+   "filename": "excel_lesson-1_11-finished-intake-log-saved.png",
+   "url": "https://raw.githubusercontent.com/aagejaadmin/aageja-screenshots/main/imuaonipaa/excel-cor/lesson-1/excel_lesson-1_11-finished-intake-log-saved.png",
+   "description": "Lesson 1, Set Up the Client Intake Log — the finished sheet: title bar \"Client Intake Log - Leilani.xlsx • Saved to this PC\", sheet tab Intake Log, full headings, dates m/d/yyyy, amounts in Accounting format, columns fitted, heading row frozen.",
+   "alt": "Finished Client Intake Log saved under a new name with the Intake Log tab",
+   "module": "Lesson 1",
+   "screen": "Finished and saved",
+   "source_url": "",
+   "captured": "2026-12-06",
+   "image_size": "1456x786"
+  }
+ ]
+}
