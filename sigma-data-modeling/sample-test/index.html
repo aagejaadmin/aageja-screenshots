@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sigma Data Modeling — Sample Test</title>
+<meta name="robots" content="noindex">
+<meta name="claude:search" content="An interactive sample test of eleven multiple-choice questions on maintaining and publishing Sigma data models. The learner picks an answer, checks it, sees why the right answer is right, and gets a score at the end. A white card on a dark title band, like a short practice exam or quiz.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;700&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#f5f6f8;--card:#fff;--ink:#111114;--mute:#545966;--line:#e2e5ea;--blue:#1a70f1;--soft:#eaf2fe;--softink:#11499d;--ok:#047857;--okbg:#e7f6ee;--no:#b42318;--nobg:#fdecea}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Source Sans 3",system-ui,sans-serif}
+.top{background:#111114;color:#fff;padding:clamp(28px,4vw,48px) 0 clamp(64px,7vw,88px)}
+.top h1{max-width:1120px;margin:0 auto;padding:0 max(5vw,16px)}
+.top p{margin:0;opacity:.85}
+h1{font:700 clamp(28px,4vw,42px)/1.1 Outfit,sans-serif;margin:0;text-wrap:balance}
+main{max-width:1120px;margin:clamp(-64px,-5vw,-44px) auto 0;padding:0 max(5vw,16px) 56px;display:grid;gap:24px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;box-shadow:0 8px 28px rgb(8 30 45/.08);overflow:hidden}
+.card>header{padding:20px 24px 14px;border-bottom:1px solid var(--line)}
+h2{font:700 24px/1.15 Outfit,sans-serif;margin:0}
+.sub{margin:6px 0 0;color:var(--mute);font-weight:600}
+h3{font:700 18px/1.2 Outfit,sans-serif;margin:0 0 10px}
+.body{padding:20px 24px 24px}
+ul{margin:0;padding-left:20px} li{padding:2px 0} li::marker{color:var(--blue)}
+a{color:var(--softink);font-weight:600;text-decoration:none} a:hover,a:focus-visible{text-decoration:underline}
+a:focus-visible,button:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+.abc{list-style:lower-alpha;margin:0 0 12px;padding-left:24px}.abc li{padding:3px 0}.abc li::marker{color:var(--blue);font-weight:600}
+.prose p{margin:0 0 12px;max-width:78ch}.prose p:last-child{margin-bottom:0}
+.links{margin:0;display:flex;flex-wrap:wrap;gap:10px}
+.lk{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:8px 18px;border-radius:10px;background:var(--blue);color:#fff!important;font-weight:600;text-decoration:none!important;white-space:nowrap}
+.lk:hover{filter:brightness(1.07)}
+.lk.play::before{content:"";border-left:9px solid currentColor;border-top:6px solid transparent;border-bottom:6px solid transparent}
+.lk.go::after{content:"↗";font-weight:400}
+.src{display:grid;grid-template-columns:1fr 1fr;gap:12px 40px;font-size:15px}
+.src li{padding:3px 0;line-height:1.4}
+@media(max-width:560px){.src{grid-template-columns:1fr}}
+/* quiz */
+.quiz{max-width:820px}
+.qtop{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:12px;flex-wrap:wrap}
+.pill{background:var(--soft);color:var(--softink);font-weight:600;font-size:14px;padding:4px 10px;border-radius:999px}
+.dots{display:flex;gap:6px} .dots i{width:10px;height:10px;border-radius:50%;background:var(--line)} .dots i.on{background:var(--blue)} .dots i.r{background:var(--ok)} .dots i.w{background:var(--no)}
+.scen{background:#f7f8fa;border:1px solid var(--line);border-radius:10px;padding:14px 16px;margin:0 0 14px}
+.qq{font:700 19px/1.35 Outfit,sans-serif;margin:0 0 14px}
+.opts{display:grid;gap:10px;margin:0 0 16px;padding:0;list-style:none}
+.opt{width:100%;text-align:left;display:flex;gap:12px;align-items:flex-start;padding:12px 14px;border:1.5px solid var(--line);border-radius:10px;background:#fff;font:inherit;color:inherit;cursor:pointer}
+.opt:hover:not([disabled]){border-color:var(--blue)}
+.opt .k{flex:none;width:28px;height:28px;border-radius:50%;border:1.5px solid var(--line);display:grid;place-items:center;font-weight:600;font-size:14px}
+.opt.sel{border-color:var(--blue);background:var(--soft)} .opt.sel .k{background:var(--blue);border-color:var(--blue);color:#fff}
+.opt.right{border-color:var(--ok);background:var(--okbg)} .opt.right .k{background:var(--ok);border-color:var(--ok);color:#fff}
+.opt.wrong{border-color:var(--no);background:var(--nobg)} .opt.wrong .k{background:var(--no);border-color:var(--no);color:#fff}
+.opt[disabled]{cursor:default}
+.fb{border-radius:10px;padding:12px 16px;margin:0 0 16px} .fb.ok{background:var(--okbg)} .fb.no{background:var(--nobg)}
+.fb b{display:block;margin-bottom:4px}
+.act{display:flex;gap:10px;flex-wrap:wrap}
+.btn{min-height:44px;padding:8px 18px;border-radius:10px;border:0;background:var(--blue);color:#fff;font:600 16px "Source Sans 3",sans-serif;cursor:pointer}
+.btn[disabled]{opacity:.45;cursor:default}
+.btn.ghost{background:var(--soft);color:var(--softink)}
+.score{font:700 28px Outfit,sans-serif;margin:0 0 6px}
+.foot{color:var(--mute);font-size:14px;text-align:center;margin:0}
+@media(max-width:600px){.card>header,.body{padding-left:16px;padding-right:16px}}
+</style></head><body>
+<div class="top"><h1>Sigma Data Modeling — Sample Test</h1></div>
+<main>
+<section class="card">
+<header><h2>Try the sample test questions</h2><p class="sub">Domain D4 — Data Model Maintenance &amp; Publishing · Customer: Business Users</p></header>
+<div class="body"><div class="quiz" id="quiz"></div></div>
+</section>
+</main>
+<p class="foot">Prepared by AaGeJa · December 2026</p>
+
+<script>
+(function(){
+var Q=[{"tag": "Validating a change", "scenario": "A data analyst has edited the Revenue data model, removing a column that several workbooks reference. She wants to check which documents will break before she commits the change. She opens the data model, clicks the down arrow next to Publish, and selects Validate content. The Content Validation modal opens and marks the removed column with a warning icon. She needs to find out which workbooks depend on that column.", "question": "What should she do next to see the list of affected documents?", "answers": ["Select the broken column in the modal and then choose Downstream lineage.", "Close the modal, open each workbook in the organization, and check whether it references the column.", "Click Publish immediately so the platform identifies broken workbooks after the change is committed.", "Look for the warning icon on the Publish button to count how many elements are broken."], "correct": 0, "why": "Within the Content Validation modal, selecting Downstream lineage shows the list of documents that use the affected element as a source. That is the documented tool for predicting which workbooks will break before the publish is committed."}, {"tag": "Validating a change", "scenario": "An analytics engineer modifies the Orders data model by changing the data type of a date column that several downstream formulas reference. He opens the Content Validation modal and sees the column listed with a warning icon, but the warning description reads only 'Broken column'. He needs to understand exactly which downstream formula references are broken before he decides how to resolve them.", "question": "What should he do to identify the specific broken references?", "answers": ["Publish the change and ask workbook owners to report errors after the fact.", "Look at the warning icon on the Publish button to determine how many columns are affected.", "Expand the broken column entry in the modal to review what is specifically broken.", "Select Downstream lineage to read the list of broken column references within the element."], "correct": 2, "why": "The modal allows the practitioner to select any broken element to review what is specifically broken. Expanding the broken column entry is the documented step for identifying which particular references are affected."}, {"tag": "Validating a change", "scenario": "A data analyst is about to publish an update to the Customers data model. No warning icon appears on the Publish button. She wants to confirm there are no breaking changes before proceeding, even though the platform has not flagged any.", "question": "Which action opens the Content Validation modal in this situation?", "answers": ["Select Publish and wait for the Content Validation modal to appear automatically.", "Click the down arrow next to Publish and select Validate content.", "Open the Downstream lineage panel from the data model canvas before clicking Publish.", "Proceed with publishing, because the absence of a warning icon confirms no breaking changes exist."], "correct": 1, "why": "The documented procedure states that clicking the down arrow next to Publish and selecting Validate content opens the Content Validation modal at any time, even when no warning icon is present."}, {"tag": "Publishing a change", "scenario": "An analytics engineer has updated a production data model at Meridian Analytics, renaming several columns. The Content Validation modal opens and she selects Auto fix. Sigma proposes replacement mappings for every broken column.", "question": "What should she do before proceeding?", "answers": ["Proceed immediately, because Auto fix has verified each replacement against the column's data type.", "Close the modal and publish without validation to skip the mapping step.", "Switch to the manual mapping tab so that each replacement can be chosen by data type.", "Review each proposed mapping to confirm it is correct before continuing."], "correct": 3, "why": "Auto fix proposes replacements based on name matching but does not guarantee a correct match. The documented step is to review the proposed mappings before proceeding, so reviewing is the required next action."}, {"tag": "Publishing a change", "scenario": "During manual mapping in the Content Validation modal at Brightfield Co., an analytics engineer is resolving a broken column whose original type was Date. She opens the replacement dropdown for that column.", "question": "Which columns appear in the dropdown as available replacements?", "answers": ["Date columns from the updated data model.", "All columns from the updated data model, regardless of type.", "All columns whose names resemble the broken column's name.", "All columns currently flagged as broken in the Content Validation modal."], "correct": 0, "why": "The manual mapping procedure enforces a data-type constraint: only columns whose type matches the broken column's type appear in the replacement dropdown. The broken column is Date, so only Date columns are listed."}, {"tag": "Publishing a change", "scenario": "A data model owner at Crestview Group removes a calculated column that several downstream workbooks reference. She chooses Publish without validation, which publishes the change immediately.", "question": "What will users of those downstream workbooks see?", "answers": ["No change — the workbooks continue to display the column's last cached value.", "A prompt asking each workbook owner to map the missing column before the workbook opens.", "A change-history entry attributed to the data model owner who published the change.", "An error message stating the referenced element was not found."], "correct": 3, "why": "Choosing Publish without validation publishes breaking changes without mapping anything. Downstream documents then display errors — specifically messages such as 'Object Does Not Exist: Data model element not found' — because the referenced element no longer exists."}, {"tag": "Updating a data model", "scenario": "An analytics engineer at Meridian Analytics opens a data model in edit mode and renames a column that several downstream workbooks reference. Before clicking Publish, she notices a warning icon has appeared on the Publish button.", "question": "What does the warning icon on the Publish button indicate?", "answers": ["Content validation has already updated the broken references in downstream workbooks.", "The column rename has been saved but the data model is not yet in edit mode.", "The data model contains a change that will break downstream content if published.", "Downstream workbooks have already detected the broken column and stopped loading."], "correct": 2, "why": "When a data model is in edit mode and contains a change that will break downstream content, the Publish button displays a warning icon. The icon is the editor's first signal that a breaking change is present before publication — not a confirmation that anything downstream has changed yet."}, {"tag": "Updating a data model", "scenario": "A data modeller at Crestline Data removes a join relationship from a data model. She runs content validation and uses the Content Validation modal to map each broken downstream reference to a replacement relationship. After mapping all entries, she wants to confirm the data model itself now reflects the intended join structure.", "question": "What must she do to update the join relationship inside the data model?", "answers": ["Select a replacement in the Relationships tab of the Content Validation modal, which also updates the relationship inside the data model.", "Edit the relationship directly inside the data model, because content validation does not change relationships within the model.", "Publish the mapped changes, because publishing applies the content-validation mappings back to the data model.", "Finish validating and leave the relationship as None, which removes the dependency from the data model."], "correct": 1, "why": "Content validation maps how downstream documents refer to data model elements. It does not change formulas or relationships inside the data model. To update the join relationship inside the model, the modeller must edit it directly within the data model, separately from the content validation step."}, {"tag": "Updating a data model", "scenario": "An analytics engineer at Ridgeway Analytics modifies a relationship in a data model. The Content Validation modal opens and shows a broken relationship entry. She selects the broken element and opens the Relationships tab. The dropdown lists three possible replacements, each showing a relationship name and a target element.", "question": "What should she do before selecting a replacement relationship?", "answers": ["Review the destination shown for the replacement to confirm the selection is valid.", "Publish the data model immediately so the warning clears before mapping.", "Select the first entry in the dropdown, because the modal lists replacements in order of best match.", "Close the modal and update the relationship inside the data model before returning to validation."], "correct": 0, "why": "The manual mapping procedure states that for each broken relationship the editor should open the dropdown of possible replacements, then review the target to confirm the replacement is valid before selecting it. Skipping this review risks mapping to an incorrect target."}, {"tag": "Lesson 3 · Materialization", "scenario": "An analytics engineer at Halston Metrics has set up a materialization schedule for a data model element: she opened the data model in edit mode, clicked the + icon next to MATERIALIZATION, selected the tables, and set the frequency. She asks whether the schedule is now active.", "question": "Which action activates the materialization schedule?", "answers": ["Setting the frequency in the schedule form, which saves and activates the schedule immediately.", "Clicking Materialize now, which triggers the first run and starts the recurring schedule.", "Opening the Materialization schedules modal, which registers the schedule with the system.", "Publishing the data model after setting the schedule."], "correct": 3, "why": "The schedule-creation procedure ends with publishing the data model to activate the schedule. Steps prior to publish configure the schedule but do not make it live."}, {"tag": "Lesson 3 · Materialization", "scenario": "A data analyst at Thornfield Analytics opens a data model that contains a materialized element. She needs to adjust the element's definition and opens it in a draft. She expects to see the pre-computed materialized data as she works.", "question": "What does Sigma query when she edits the element in the draft?", "answers": ["The latest materialized data, because Sigma uses it whenever the element is opened.", "A cached copy from the most recent job shown in the materialization job history.", "Live data from the warehouse, because pre-computed materialized data is not used while working in a draft.", "Live data when a page control targets the materialized element directly; otherwise materialized data."], "correct": 2, "why": "When editing a materialized element in a draft, Sigma does not use the materialized data. It queries live data to ensure accurate results during editing. The analyst will not see the pre-computed materialized result while working in the draft."}];
+var L='ABCD',box=document.getElementById('quiz'),i=0,score=0,res=[],sel=null,done=false,order=[];
+function shuffle(n){var a=[];for(var k=0;k<n;k++)a.push(k);for(var k=n-1;k>0;k--){var j=Math.floor(Math.random()*(k+1));var t=a[k];a[k]=a[j];a[j]=t;}return a;}
+function esc(s){var d=document.createElement('div');d.textContent=s;return d.innerHTML;}
+function dots(){var h='';for(var k=0;k<Q.length;k++){var c=k<res.length?(res[k]?'r':'w'):(k===i?'on':'');h+='<i class="'+c+'"></i>';}return '<span class="dots" aria-hidden="true">'+h+'</span>';}
+function show(){
+ if(i>=Q.length){box.innerHTML='<p class="score">'+score+' of '+Q.length+' correct</p><p>Every question is written from Sigma\'s own documentation, with the answer traceable to the source text.</p><div class="act"><button class="btn" id="again">Try again</button></div>';document.getElementById('again').onclick=function(){i=0;score=0;res=[];show();};return;}
+ var q=Q[i];sel=null;done=false;order=shuffle(q.answers.length);
+ var h='<div class="qtop"><span class="pill">Question '+(i+1)+' of '+Q.length+' · '+esc(q.tag)+'</span>'+dots()+'</div>';
+ h+='<p class="scen">'+esc(q.scenario)+'</p><p class="qq">'+esc(q.question)+'</p><ul class="opts">';
+ order.forEach(function(o,p){h+='<li><button class="opt" data-o="'+o+'"><span class="k">'+L[p]+'</span><span>'+esc(q.answers[o])+'</span></button></li>';});
+ h+='</ul><div id="fb"></div><div class="act"><button class="btn" id="go" disabled>Check answer</button></div>';
+ box.innerHTML=h;
+ box.querySelectorAll('.opt').forEach(function(b){b.onclick=function(){if(done)return;box.querySelectorAll('.opt').forEach(function(x){x.classList.remove('sel');});b.classList.add('sel');sel=+b.dataset.o;document.getElementById('go').disabled=false;};});
+ document.getElementById('go').onclick=function(){
+  if(!done){done=true;var ok=sel===q.correct;if(ok)score++;res.push(ok);
+   box.querySelectorAll('.opt').forEach(function(x){x.disabled=true;var o=+x.dataset.o;if(o===q.correct)x.classList.add('right');else if(o===sel)x.classList.add('wrong');x.classList.remove('sel');});
+   var letter=L[order.indexOf(q.correct)];
+   document.getElementById('fb').innerHTML='<div class="fb '+(ok?'ok':'no')+'"><b>'+(ok?'Correct.':'Not quite. The answer is '+letter+'.')+'</b>'+esc(q.why)+'</div>';
+   box.querySelector('.dots').outerHTML=dots();
+   this.textContent=(i<Q.length-1)?'Next question':'See your score';}
+  else{i++;show();}
+ };
+}
+show();
+})();
+</script>
+</body>
+</html>
