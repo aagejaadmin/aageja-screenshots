@@ -1,0 +1,37 @@
+{
+  "product": "Cornerstone Workforce Planning",
+  "client": "Cornerstone",
+  "captured": "2026-12-14",
+  "image_size": "5760x3744",
+  "count": 1,
+  "not_captured": [],
+  "capture_method": "Not captured from a live system: the product image published on Cornerstone's Workforce Planning product page (https://www.cornerstoneondemand.com/platform/workforce-planning/), saved at full size. The roles and numbers are the ones in that image.",
+  "images": [
+    {
+      "folder": "people-graph",
+      "filename": "cornerstone-workforce-planning_people-graph_supply-strain-role-panel.png",
+      "url": "https://raw.githubusercontent.com/aagejaadmin/aageja-screenshots/main/cornerstone-workforce-planning/people-graph/cornerstone-workforce-planning_people-graph_supply-strain-role-panel.png",
+      "description": "People Graph colored by supply strain: Engineering (2,090 people) and its roles as circles sized by headcount, with skill levels such as AWS 88% and Kubernetes 76%. The side panel shows why the Platform/SRE engineer role reads Watch (attrition 13.7%, eligible to retire 9.5%, open reqs 2.4%, each against its Watch and Strained thresholds) and its AI exposure: 27.4% likely, with all work split Automate 15%, Augment 12%, Human-edge 73%.",
+      "alt": "Cornerstone Workforce Planning People Graph colored by supply strain, with the Platform/SRE engineer role panel",
+      "elements": [
+        "button: Divisions",
+        "button: Roles",
+        "button: Tasks",
+        "button: Skills",
+        "button: Supply strain",
+        "button: Plan impact",
+        "button: Market gap",
+        "button: AI exposure",
+        "panel: Platform/SRE engineer (Watch)",
+        "section: Why it reads Watch",
+        "section: AI exposure",
+        "legend: Size = headcount; Steady, Watch, Strained"
+      ],
+      "module": "Lesson 1",
+      "screen": "People Graph - supply strain and role detail",
+      "source_url": "https://www.cornerstoneondemand.com/platform/workforce-planning/",
+      "captured": "2026-12-14",
+      "image_size": "5760x3744"
+    }
+  ]
+}
